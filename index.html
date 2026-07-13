@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia Tech</title>
+<style>@import url('https://fonts.googleapis.com/css2?family=Montenegrin+Gothic+One&display=swap');</style>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Academia Tech</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Cursos</a></li>
+                <li><a href="#">Professores</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="banner">
+            <h2>Aprenda Tecnologia do Zero</h2>
+            <p>
+                Desenvolva habilidades em HTML, CSS, JavaScript,
+                Banco de Dados e Power BI.
+            </p>
+
+            <button>Saiba Mais</button>
+        </section>
+
+        <section class="cursos">
+
+            <div class="card">
+                <h3>HTML5</h3>
+                <p>Aprenda a criar páginas web utilizando HTML.</p>
+            </div>
+
+            <div class="card">
+                <h3>CSS3</h3>
+                <p>Aprenda a estilizar páginas modernas.</p>
+            </div>
+
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>Deixe suas páginas interativas.</p>
+            </div>
+
+        </section>
+
+        <section class="contato">
+
+            <h2>Contato</h2>
+
+            <form>
+
+                <label>Nome</label>
+                <input type="text">
+
+                <label>E-mail</label>
+                <input type="email">
+
+                <label>Mensagem</label>
+                <textarea rows="5"></textarea>
+
+                <button>Enviar</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>2026 - Academia Tech - Todos os direitos reservados.</p>
+
+    </footer>
+
+        <!-- ============================================================ -->
+    <!--  BLOCO DE EXPLICAÇÕES SOBRE JAVASCRIPT (exemplos no console)   -->
+    <!-- ============================================================ -->
+    <script>
+        /**
+         * =================================================================
+         *  JAVASCRIPT - CARACTERÍSTICAS DA LINGUAGEM
+         * =================================================================
+         * - Linguagem de alto nível, interpretada, orientada a objetos e
+         *   baseada em protótipos.
+         * - Tipagem dinâmica: uma variável pode armazenar qualquer tipo de
+         *   dado e seu tipo pode mudar em tempo de execução.
+         * - Multiparadigma: suporta programação funcional, imperativa e OOP.
+         * - Executada no lado do cliente (navegador) e também no servidor
+         *   (Node.js).
+         * - Case-sensitive, ou seja, 'variavel' e 'Variavel' são diferentes.
+         * =================================================================
+         */
+
+        console.log('=== CARACTERÍSTICAS DA LINGUAGEM ===');
+        console.log('JavaScript é dinâmico, baseado em protótipos e multiparadigma.');
+
+        // =================================================================
+        // 1. SINTAXE BÁSICA
+        // =================================================================
+        // Comentários: // (linha) ou /* ... */ (bloco)
+        // Instruções terminam com ; (opcional, mas recomendado)
+        // Blocos de código são delimitados por { }
+        // Identificadores (nomes de variáveis/funções) podem conter letras,
+        // números, _ e $, mas não podem começar com número.
+
+        console.log('\n=== SINTAXE ===');
+        console.log('Comentários, blocos com { }, instruções com ;');
+
+        // =================================================================
+        // 2. TIPOS DE DADOS PRIMITIVOS E REFERÊNCIA
+        // =================================================================
+        // Primários (imutáveis):
+        //   - string: sequência de caracteres (ex: "Olá")
+        //   - number: inteiros e decimais (ex: 42, 3.14)
+        //   - boolean: true ou false
+        //   - undefined: variável declarada mas sem valor
+        //   - null: representa ausência intencional de valor
+        //   - symbol (ES6): identificador único
+        //   - bigint (ES2020): inteiros arbitrariamente grandes
+        // Referência:
+        //   - object: coleções de propriedades (ex: { }, [ ], new Date(), etc.)
+
+        console.log('\n=== TIPOS DE DADOS ===');
+        let texto = 'Olá, mundo!';
+        let numero = 42;
+        let booleano = true;
+        let indefinido; // undefined
+        let vazio = null;
+        console.log('string:', texto, typeof texto);
+        console.log('number:', numero, typeof numero);
+        console.log('boolean:', booleano, typeof booleano);
+        console.log('undefined:', indefinido, typeof indefinido);
+        console.log('null:', vazio, typeof vazio); // typeof null retorna "object" (bug histórico)
+
+        // =================================================================
+        // 3. VARIÁVEIS
+        // =================================================================
+        // - var: escopo de função, permite redeclaração (não recomendado)
+        // - let: escopo de bloco, não permite redeclaração no mesmo escopo
+        // - const: escopo de bloco, valor constante (não pode ser reatribuído)
+
+        console.log('\n=== VARIÁVEIS ===');
+        var nomeVar = 'Maria'; // escopo global/função
+        let nomeLet = 'João'; // escopo de bloco
+        const PI = 3.14159; // constante, não pode ser reatribuída
+        console.log('var:', nomeVar);
+        console.log('let:', nomeLet);
+        console.log('const (PI):', PI);
+        // PI = 3.14; // ERRO! Assignment to constant variable.
+
+        // =================================================================
+        // 4. EXPRESSÕES
+        // =================================================================
+        // Expressões são combinações de valores, operadores e variáveis que
+        // produzem um resultado. Tipos:
+        //   - Aritméticas: +, -, *, /, % (resto), ** (potência)
+        //   - Lógicas: && (E), || (OU), ! (NÃO)
+        //   - Comparação: ==, === (igualdade estrita), !=, !==, >, <, >=, <=
+        //   - Atribuição: =, +=, -=, *=, etc.
+        //   - Ternária: condição ? valorSeVerdadeiro : valorSeFalso
+
+        console.log('\n=== EXPRESSÕES ===');
+        let a = 10,
+            b = 3;
+        console.log('Aritmética: a + b =', a + b);
+        console.log('Potência: a ** b =', a ** b);
+        console.log('Comparação: a === b?', a === b);
+        console.log('Lógica: (a > 5) && (b < 5)?', (a > 5) && (b < 5));
+        console.log('Ternária: a > b ? "maior" : "menor ou igual" =', a > b ? 'maior' : 'menor ou igual');
+
+        // =================================================================
+        // 5. COMANDOS (ESTRUTURAS DE CONTROLE)
+        // =================================================================
+        // - Condicionais: if, else if, else, switch
+        // - Laços: for, while, do...while, for...in, for...of
+        // - Tratamento de exceções: try...catch...finally
+
+        console.log('\n=== COMANDOS ===');
+        // if/else
+        let idade = 18;
+        if (idade >= 18) {
+            console.log('if: Maior de idade');
+        } else {
+            console.log('if: Menor de idade');
+        }
+
+        // switch
+        let dia = 3;
+        switch (dia) {
+            case 1:
+                console.log('switch: Domingo');
+                break;
+            case 2:
+                console.log('switch: Segunda');
+                break;
+            default:
+                console.log('switch: Outro dia');
+        }
+
+        // for loop
+        console.log('for: números de 0 a 4');
+        for (let i = 0; i < 5; i++) {
+            console.log(i);
+        }
+
+        // while
+        let cont = 0;
+        while (cont < 3) {
+            console.log('while: cont =', cont);
+            cont++;
+        }
+
+        // =================================================================
+        // 6. FUNÇÕES
+        // =================================================================
+        // Funções são blocos de código reutilizáveis.
+        // Podem ser declaradas de várias formas:
+        //   - Declaração de função (function nome() { ... })
+        //   - Expressão de função (const nome = function() { ... })
+        //   - Arrow function (const nome = () => { ... })
+        //   - Funções anônimas e imediatas (IIFE)
+        // Parâmetros e retorno opcionais.
+
+        console.log('\n=== FUNÇÕES ===');
+        // Declaração
+        function saudacao(nome) {
+            return 'Olá, ' + nome + '!';
+        }
+        console.log('Declaração:', saudacao('Ana'));
+
+        // Expressão
+        const quadrado = function(x) {
+            return x * x;
+        };
+        console.log('Expressão: quadrado(5) =', quadrado(5));
+
+        // Arrow function
+        const soma = (x, y) => x + y;
+        console.log('Arrow function: soma(3,4) =', soma(3, 4));
+
+        // Função com parâmetro padrão
+        function cumprimento(nome = 'visitante') {
+            return 'Bem-vindo, ' + nome;
+        }
+        console.log('Parâmetro padrão:', cumprimento());
+        console.log('Parâmetro padrão:', cumprimento('Carlos'));
+
+        // =================================================================
+        // 7. OBJETOS
+        // =================================================================
+        // Objetos são coleções de propriedades (chave: valor) e métodos.
+        // Podem ser criados com { }, new Object(), Object.create(), etc.
+        // Propriedades podem ser acessadas com notação de ponto (.) ou
+        // colchetes ([]).
+
+        console.log('\n=== OBJETOS ===');
+        const pessoa = {
+            nome: 'Laura',
+            idade: 28,
+            'cidade': 'São Paulo', // chave com espaço pode usar aspas
+            saudacao: function() {
+                return 'Oi, eu sou ' + this.nome;
+            },
+            // ES6: método abreviado
+            aniversario() {
+                this.idade++;
+            }
+        };
+        console.log('Objeto pessoa:', pessoa);
+        console.log('Acesso por ponto: nome =', pessoa.nome);
+        console.log('Acesso por colchetes: cidade =', pessoa['cidade']);
+        console.log('Método saudacao():', pessoa.saudacao());
+        pessoa.aniversario();
+        console.log('Após aniversário, idade =', pessoa.idade);
+
+        // Adicionar nova propriedade dinamicamente
+        pessoa.profissao = 'Desenvolvedora';
+        console.log('Propriedade adicionada:', pessoa.profissao);
+
+        // =================================================================
+        // 8. VETORES (ARRAYS)
+        // =================================================================
+        // Arrays são listas ordenadas de valores, indexados a partir de 0.
+        // Podem conter qualquer tipo de dado (inclusive misturados).
+        // Possuem propriedade .length e diversos métodos para manipulação.
+
+        console.log('\n=== VETORES (ARRAYS) ===');
+        const frutas = ['Maçã', 'Banana', 'Laranja'];
+        console.log('Array inicial:', frutas);
+        console.log('Tamanho:', frutas.length);
+        console.log('Primeiro elemento:', frutas[0]);
+        console.log('Último elemento:', frutas[frutas.length - 1]);
+
+        // Adicionar/remover elementos
+        frutas.push('Uva'); // adiciona no final
+        console.log('Após push:', frutas);
+        frutas.pop(); // remove o último
+        console.log('Após pop:', frutas);
+        frutas.unshift('Morango'); // adiciona no início
+        console.log('Após unshift:', frutas);
+        frutas.shift(); // remove o primeiro
+        console.log('Após shift:', frutas);
+
+        // Métodos úteis
+        console.log('Índice da Banana:', frutas.indexOf('Banana'));
+        frutas.sort(); // ordenação
+        console.log('Ordenado:', frutas);
+
+        // Iteração com forEach
+        console.log('forEach:');
+        frutas.forEach((item, indice) => {
+            console.log(indice + ':', item);
+        });
+
+        // Map (cria um novo array)
+        const maiusculas = frutas.map(fruta => fruta.toUpperCase());
+        console.log('Map (maiúsculas):', maiusculas);
+
+        // Filter
+        const frutasComA = frutas.filter(fruta => fruta.includes('a'));
+        console.log('Filter (contém "a"):', frutasComA);
+
+        // Reduce (soma de números, por exemplo)
+        const numeros = [1, 2, 3, 4, 5];
+        const somaTotal = numeros.reduce((acumulador, valor) => acumulador + valor, 0);
+        console.log('Reduce (soma):', somaTotal);
+
+        // =================================================================
+        // 9. CARACTERÍSTICAS ADICIONAIS (resumo)
+        // =================================================================
+        console.log('\n=== OUTRAS CARACTERÍSTICAS ===');
+        console.log('- Hoisting: declarações de var e funções são içadas.');
+        console.log('- Closures: funções que "lembram" o escopo em que foram criadas.');
+        console.log('- Prototype: herança via cadeia de protótipos.');
+        console.log('- Assíncrono: Promises, async/await, callbacks.');
+        console.log('- Módulos: import/export (ES6).');
+
+        // Exemplo de closure
+        function contador() {
+            let count = 0;
+            return function() {
+                count++;
+                return count;
+            };
+        }
+        const incrementar = contador();
+        console.log('Closure: incrementar() =', incrementar());
+        console.log('Closure: incrementar() =', incrementar());
+
+        console.log('\nTodos os exemplos foram executados no console.');
+        console.log('Abra o console do navegador (F12) para ver as saídas.');
+    </script>
+
+</body>
+</html>
